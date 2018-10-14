@@ -3,6 +3,7 @@
 - Study Django
 - Study how to use Firebase
 - Design webpage
+- Study how to test each part of project
 
 ## Kornphon (Drive)
 - 
