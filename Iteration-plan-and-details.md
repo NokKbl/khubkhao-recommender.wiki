@@ -6,6 +6,7 @@
      * Learn how to deploy on firebase hosting and heroku.
      * Learn how to manage database.
      * Learn how to interact between Django & React.
+- **Total story points:** 40 points.
 
 **2nd iteration**
 - **Date:** 23/10/2018 - 3/11/2018
@@ -16,6 +17,7 @@
      * Make initial index page.
      * Write unit test for react.
      * Django can interact with React.
+- **Total story points:** 82 points.
 
 **3rd iteration**
 - **Date:** 4/11/2018 - 10/11/2018
