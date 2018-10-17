@@ -30,3 +30,8 @@
 **5th iteration**
 - **Date:** 25/11/2018 - 01/12/2018
 - **Goal(s):** Login page using OAuth and user able to rate foods.
+
+
+Notes:
+- See more details on [Waffle Board View](https://waffle.io/NokKbl/khubkhao-recommender)
+- In Waffle Board View, 1 story point equals to 4 hours.
