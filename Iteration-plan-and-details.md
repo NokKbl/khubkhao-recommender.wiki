@@ -1,10 +1,21 @@
 **1st iteration**
 - **Date:** 16/10/2018 - 22/10/2018
 - **Goal(s):** Study on tools that we’ll use in this project.
+* Learn React, unit test.
+* Learn Django, unit test. 
+* Learn how to deploy on firebase hosting and heroku.
+* Learn how to manage database.
+* Learn how to interact between Django & React.
 
 **2nd iteration**
 - **Date:** 23/10/2018 - 3/11/2018
 - **Goal(s):** User requirement page and show foods in that category.
+* Manage database for each food.
+* Separate the data into category.
+* Write unit test for food in each category.
+* Make initial index page.
+* Write unit test for react.
+* Django can interact with React.
 
 **3rd iteration**
 - **Date:** 4/11/2018 - 10/11/2018
