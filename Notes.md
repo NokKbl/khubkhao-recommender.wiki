@@ -9,3 +9,17 @@
 
 - About Waffle
 > Waffle has story point system, so, we will determine 1 story point for 4 hours to estimate time for each work.  
+
+- To use ManyToManyField relationships Field
+```Python
+class Food(models.Model):
+    food_name = models.CharField(max_length=50)
+    def __str__(self):
+        return self.food_name
+
+class Category(models.Model):
+    category_name = models.CharField(max_length=128)
+    items = models.ManyToManyField(Food)
+    def __str__(self):
+        return self.category_name
+```
