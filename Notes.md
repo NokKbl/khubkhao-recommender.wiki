@@ -23,3 +23,18 @@ class Category(models.Model):
     def __str__(self):
         return self.category_name
 ```
+- To setting postgresql for test
+    in khunkhaoRec/setting.py
+```
+    if 'test' in sys.argv:
+    DATABASES['default'] = {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'khubkhao_db',
+        'USER': 'postgres',
+        'PASSWORD': 'pxz',
+        'HOST': 'localhost'
+    }
+```
+
+    
+
