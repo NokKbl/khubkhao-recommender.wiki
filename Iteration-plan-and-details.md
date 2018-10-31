@@ -9,7 +9,7 @@
 - **Total story points:** 40 points.
 
 **2nd iteration**
-- **Date:** 23/10/2018 - 3/11/2018
+- **Date:** 23/10/2018 - 4/11/2018
 - **Goal(s):** User requirement page and show foods in that category.
      * Manage database for each food.
      * Separate the data into category.
@@ -20,15 +20,15 @@
 - **Total story points:** 82 points.
 
 **3rd iteration**
-- **Date:** 4/11/2018 - 10/11/2018
+- **Date:** 5/11/2018 - 11/11/2018
 - **Goal(s):** Show rating of each foods from all categories.
 
 **4th iteration**
-- **Date:** 11/11/2018 - 24/11/2018
+- **Date:** 12/11/2018 - 25/11/2018
 - **Goal(s):** Add more specific filter for user requirement.
 
 **5th iteration**
-- **Date:** 25/11/2018 - 01/12/2018
+- **Date:** 26/11/2018 - 02/12/2018
 - **Goal(s):** Login page using OAuth and user able to rate foods.
 
 
