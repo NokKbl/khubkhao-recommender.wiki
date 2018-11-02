@@ -7,10 +7,12 @@
 - Thai food x60
 - Vietnamese food x60
 
-**Types (x No. of food in each ethnic)**
-- Rice dish x10
-- Noodles dish x15
-- Pasta dish x10
-- Seafood x5
-- Healthy food x10
-- Vegetarian food x5
+**Types**
+- Rice dish
+- Noodles dish
+- Pasta dish
+- Seafood
+- Healthy food
+- Vegetarian food
+
+**Each ethnic must contains at least 3 types**
