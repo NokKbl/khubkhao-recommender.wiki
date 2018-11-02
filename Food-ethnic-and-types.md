@@ -15,4 +15,4 @@
 - Healthy food
 - Vegetarian food
 
-**Each ethnic must contains at least 3 types**
+Notes: **Each ethnic must contains at least 3 types**
