@@ -1,3 +1,3 @@
-# Welcome to the khubkhao-recommender wiki!
+### Welcome to the KhubKhao-Recommender Wiki!
 
-We’ll put our iteration plans, design documents, summary of ideas from retrospectives, and other material useful into this Wiki.
+We’ll put our iteration plan, design documents, ideas and other material useful for our project into this Wiki.
