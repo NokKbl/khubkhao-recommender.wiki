@@ -1,6 +1,6 @@
 **1st iteration**
 - **Date:** 16/10/2018 - 22/10/2018
-- **Goal(s):** Study on tools that we’ll use in this project.
+- **Goal(s): Study on tools that we’ll use in this project.**
      * Learn React, unit test.
      * Learn Django, unit test. 
      * Learn how to deploy on Heroku.
@@ -10,9 +10,9 @@
 
 **2nd iteration**
 - **Date:** 23/10/2018 - 4/11/2018
-- **Goal(s):** User requirement page and show foods in that category.
+- **Goal(s): Show list of criteria and foods.**
      * Manage database for each food.
-     * Separate the data into category.
+     * Separate the foods into category.
      * Make initial index page.
      * Write unit test for frontend part.
      * Write unit test for backend part.
@@ -20,17 +20,20 @@
 
 **3rd iteration**
 - **Date:** 5/11/2018 - 11/11/2018
-- **Goal(s):** Show rating of each foods from all categories.
-- **Total story points:** xx points
+- **Goal(s): Show rating of each foods from all categories.**
+    * Sort rating of foods in each category.
+    * Write unit test for ordered food in each category.
+    * Improve web page to support ordered food items.
+- **Total story points:** 39 points
 
 **4th iteration**
 - **Date:** 12/11/2018 - 25/11/2018
-- **Goal(s):** Add more specific filter for user requirement.
+- **Goal(s): User have more criteria choices to select.**
 - **Total story points:** xx points
 
 **5th iteration**
 - **Date:** 26/11/2018 - 02/12/2018
-- **Goal(s):** Login page using OAuth and user able to rate foods.
+- **Goal(s): User can login and able to rate foods.**
 - **Total story points:** xx points
 
 
