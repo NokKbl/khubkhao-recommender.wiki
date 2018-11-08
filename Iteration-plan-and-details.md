@@ -46,7 +46,7 @@
 - **Goal:** Better code quality.
 - **Tasks:**
     * Improve controllers to handle invalid requests.
-    * Sort rating can support ordered rating from seed database and user.
+    * Production support ordered rating from seed database and user.
     * Add security into production.
 - **Total story points:** 26 points
 
