@@ -24,7 +24,7 @@
 - **Date:** 5/11/2018 - 11/11/2018
 - **Goal:** Web page can show list of sorted foods.
 - **Tasks:**
-    * Write unit test for sorted food.
+    * Write unit test for database(seed).
     * Learn about seed database in Django.
     * Set Django project to load seed data.
     * Write JSON file to seed database.
