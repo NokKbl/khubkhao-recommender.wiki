@@ -25,7 +25,6 @@
 - **Goal:** Web page can show list of sorted foods.
 - **Tasks:**
     * Write unit test for sorted food.
-    * Web page support sorted food items.
     * Learn about seed database in Django.
     * Set Django project to load seed data.
     * Write JSON file to seed database.
@@ -48,6 +47,7 @@
     * Improve controllers to handle invalid requests.
     * Production support ordered rating from seed database and user.
     * Add security into production.
+    * Web page support sorted food items.
 - **Total story points:** 26 points
 
 
