@@ -48,7 +48,7 @@
     * Production support ordered rating from seed database and user.
     * Add security into production.
     * Web page support sorted food items.
-- **Total story points:** 26 points
+- **Total story points:** 34 points
 
 
 **Notes:**
