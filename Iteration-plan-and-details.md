@@ -34,7 +34,7 @@
 - **Date:** 12/11/2018 - 25/11/2018
 - **Goal:** User can login and able to rate foods.
 - **Tasks:**
-    * Foods are sorted by rating.
+    * Add feature which user can rate foods.
     * Write test controllers correctly handle both valid and invalid requests.
     * Add auth for user login.
     * Add feature which user can rate foods.
