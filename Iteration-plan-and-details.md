@@ -37,8 +37,8 @@
     * Add feature which user can rate foods.
     * Write test controllers correctly handle both valid and invalid requests.
     * Add auth for user login.
-    * Add feature which user can rate foods.
-- **Total story points:** 86 points
+    * Improve README.md
+- **Total story points:** 93 points
 
 **5th iteration**
 - **Date:** 26/11/2018 - 02/12/2018
@@ -47,8 +47,9 @@
     * Improve controllers to handle invalid requests.
     * Production support ordered rating from seed database and user.
     * Add security into production.
-    * Web page support sorted food items.
-- **Total story points:** 34 points
+    * Collect foods details.
+    * Add more foods data to JSON file.
+- **Total story points:** 45 points
 
 
 **Notes:**
