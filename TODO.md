@@ -9,7 +9,7 @@
 
 ## Kornphon (Drive)
 - Study more about Python(Learn how to manage database into category).
-- In iteration 5, remove 'user_rate' field from admin.py
+- In iteration 5, remove user_rate field from admin.py
 
 ## Kunyaruk (Nok)
 - Study how to deploy on Heroku/Firebase Hosting.
