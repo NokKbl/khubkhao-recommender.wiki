@@ -49,7 +49,8 @@
     * Add security into production.
     * Collect foods details.
     * Add more foods data to JSON file.
-- **Total story points:** 45 points
+    * Improve controllers(clean code).
+- **Total story points:** 52 points
 
 
 **Notes:**
