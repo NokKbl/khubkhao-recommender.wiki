@@ -8,10 +8,10 @@
 
 
 ## Kornphon (Drive)
-- Study more about Python(Learn how to manage database into category)
+- Study more about Python(Learn how to manage database into category).
 
 ## Kunyaruk (Nok)
-- Study how to deploy on Heroku/Firebase Hosting
+- Study how to deploy on Heroku/Firebase Hosting.
 
 ## Vichakorn (New)
-- 
+- Study more about Python(Learn how to test the project).
