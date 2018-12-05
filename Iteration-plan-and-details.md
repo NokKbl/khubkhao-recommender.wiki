@@ -13,12 +13,11 @@
 - **Date:** 23/10/2018 - 4/11/2018
 - **Goal:** Show list of criteria and foods.
 - **Tasks:**
-     * Manage database for each food.
-     * Separate the foods into category.
-     * Make initial index page.
+     * Write controllers for food to filter category and ethnic food.
+     * Write initial index.html webpage.
      * Write unit test for frontend part.
      * Write unit test for backend part.
-- **Total story points:** 82 points
+- **Total story points:** 56 points
 
 **3rd iteration**
 - **Date:** 5/11/2018 - 11/11/2018
