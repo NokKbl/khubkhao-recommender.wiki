@@ -1,0 +1,20 @@
+Name                                  | Stmts |  Miss | Cover
+----------------------------------------|------|-------|-------
+khubkhaoRec/__init__.py                  |    0    |  0  | 100%
+khubkhaoRec/settings.py                  |   40    |  0  | 100%
+khubkhaoRec/urls.py                      |    4    |  0  | 100%
+khubkhaoRec/wsgi.py                      |    4    |  4  |   0%
+khubkhaoapp/__init__.py                  |    0    |  0  | 100%
+khubkhaoapp/admin.py                     |    7    |  0  | 100%
+khubkhaoapp/apps.py                      |    3    |  3  |   0%
+khubkhaoapp/migrations/0001_initial.py   |    7    |  0  | 100%
+khubkhaoapp/migrations/__init__.py       |    0    |  0  | 100%
+khubkhaoapp/models.py                    |   74    | 11  |  85%
+khubkhaoapp/tests/test_selenium.py       |   65    |  0  | 100%
+khubkhaoapp/tests/test_urls.py           |   27    |  0  | 100%
+khubkhaoapp/tests/test_views.py          |   42    |  0  | 100%
+khubkhaoapp/tests/tests_model.py         |   79    |  0  | 100%
+khubkhaoapp/urls.py                      |    4    |  0  | 100%
+khubkhaoapp/views.py                     |  117    | 49  |  58%
+manage.py                                |    9    |  2  |  78%
+TOTAL                                    |  482    | 69  |  86%
