@@ -10,3 +10,4 @@ We’ll put our iteration plan, design documents, ideas and other material usefu
 - [Link for images of foods from Google Drive](https://drive.google.com/drive/u/1/folders/1Di6JoBJHlkQNnWMSz9sFBmYObv-i5xjB)
 - [TODO for whole members and each members](https://github.com/NokKbl/khubkhao-recommender/wiki/TODO)
 - [(Latest) Code coverage report](https://github.com/NokKbl/khubkhao-recommender/wiki/(Latest)-Code-coverage-report)
+- [Presentation Slide](https://docs.google.com/presentation/d/1nlkWe9_E4ZiwJ0H-t1WTOme0n8fdaJzTAmzyliIpeOo/edit?usp=sharing)
