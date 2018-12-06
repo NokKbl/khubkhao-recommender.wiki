@@ -1,4 +1,4 @@
-- Can create **[name of file].py** and **[name of file]_test.py** in khubkhaoapp
+- Can create **[name of file].py** and **test_[name of file].py** in khubkhaoapp
 > in test file type --->
 > **from django.test import TestCase** and
 > **from khubkhaoapp.[name of file] import [name of method]**
